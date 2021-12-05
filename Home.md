@@ -14,7 +14,11 @@ Somos una empresa especializada en el desarrollo de software. Implantamos proyec
 
 Cumplir dichos principios hace imperante una gestión fiscal disciplinada, transparente y responsable, apoyada en la utilización óptima de los recursos públicos, que permita crear las condiciones para un crecimiento económico sostenido y un mayor bienestar para la población.
 
-El Presupuesto Público
+
+***
+
+***
+_El Presupuesto Público
 
 
 [Feliz Navidad] (https://imagenesdenavidad.org/)
