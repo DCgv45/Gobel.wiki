@@ -1,5 +1,4 @@
 
-***
 # Gobel # 
 
 > ``Somos una empresa especializada en el desarrollo de software. Implantamos proyectos tecnológicos de alto impacto para las empresas, organizaciones e instituciones publicas y privadas.``
