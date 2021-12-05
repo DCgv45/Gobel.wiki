@@ -1,3 +1,4 @@
+code blocks
 # Gobel
 Somos una empresa especializada en el desarrollo de software. Implantamos proyectos tecnológicos de alto impacto para las empresas, organizaciones e instituciones publicas y privadas.
 [[Archivo:imagen1.png|miniatura|200px||Sistema Adminitrativo.]]
@@ -14,5 +15,5 @@ Somos una empresa especializada en el desarrollo de software. Implantamos proyec
 
 Cumplir dichos principios hace imperante una gestión fiscal disciplinada, transparente y responsable, apoyada en la utilización óptima de los recursos públicos, que permita crear las condiciones para un crecimiento económico sostenido y un mayor bienestar para la población.
 
-__El Presupuesto Público
+El Presupuesto Público
 
