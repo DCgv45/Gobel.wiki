@@ -15,4 +15,4 @@ Administración Financiera en el sector Público
 Cumplir dichos principios hace imperante una gestión fiscal disciplinada, transparente y responsable, apoyada en la utilización óptima de los recursos públicos, que permita crear las condiciones para un crecimiento económico sostenido y un mayor bienestar para la población.
 
 
-
+### El Presupuesto Público### 
