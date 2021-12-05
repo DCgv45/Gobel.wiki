@@ -17,10 +17,12 @@ Cumplir dichos principios hace imperante una gestión fiscal disciplinada, trans
 ### El Presupuesto Público
 
 
-|[Feliz Navidad] |(https://imagenesdenavidad.org/)|Codigo|
----------------- --------------------------------- -------
+[Feliz Navidad] (https://imagenesdenavidad.org/)Codigo
 
-|   Prueba 1     |          Prueba 2              |Prueba3
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 
 
 
