@@ -1,6 +1,6 @@
  command/control + b Welcome to the Gobel wiki!
 
-Somos una empresa especializada en el desarrollo de software. Implantamos proyectos tecnológicos de alto impacto para las empresas, organizaciones e instituciones publicas y privadas.
+``Somos una empresa especializada en el desarrollo de software. Implantamos proyectos tecnológicos de alto impacto para las empresas, organizaciones e instituciones publicas y privadas.``
 
 [[Archivo:imagen1.png|miniatura|200px||Sistema Adminitrativo.]]
 __FORCETOC__
